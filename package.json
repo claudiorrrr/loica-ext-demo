@@ -1,0 +1,7 @@
+{
+  "name": "loica-demo-install",
+  "version": "0.1.0",
+  "description": "Test SDK-only extension installed from a repo (docType + template).",
+  "repository": "https://github.com/claudiorrrr/loica-ext-demo",
+  "engines": { "loica": "1" }
+}
